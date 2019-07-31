@@ -30,11 +30,11 @@ public class multi {
 ```
 ### v2
 ```
-import java.util.Scanner;
+
 /*
   	구구단 연습 v2 입력받는 버전
  */
-
+import java.util.Scanner;
 public class multi {
 
 	public static void main(String[] args) {
