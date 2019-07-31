@@ -3,7 +3,7 @@ Practice multiplication 1 to 9
 
 ```
 /*
-  	곱하기 연습
+  	구구단 연습
  */
 
 public class multi {
