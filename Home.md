@@ -17,7 +17,7 @@ public class multi {
 		{
 			for(b=1; b<10;b++) 
 			{
-				System.out.println(a+" x "+b+" ="+a*b);
+				System.out.println(a+" x "+b+" = "+a*b);
 				//윈도우에서 ctrl + alt + down arrow 하면 해당 라인 복사
 
 			}
@@ -25,4 +25,5 @@ public class multi {
 	}
 
 }
+
 ```
