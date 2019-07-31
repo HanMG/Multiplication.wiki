@@ -1,4 +1,4 @@
-## Multiplication
+## Multiplication table
 Practice multiplication 1 to 9
 
 ### v1
